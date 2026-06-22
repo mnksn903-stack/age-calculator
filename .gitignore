@@ -1,0 +1,32 @@
+# Age Calculator — .gitignore
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+
+# Node (if ever used)
+node_modules/
+npm-debug.log*
+
+# Vercel local dev
+.vercel/
+
+# Env files
+.env
+.env.local
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*~
